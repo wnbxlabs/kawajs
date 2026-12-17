@@ -8,13 +8,13 @@
     "react",
     "redux"
   ],
-  "homepage": "https://github.com/wnbx-net/kawajs",
+  "homepage": "https://github.com/wnbxlabs/kawajs",
   "repository": {
     "type": "git",
-    "url": "https://github.com/wnbx-net/kawajs.git"
+    "url": "https://github.com/wnbxlabs/kawajs.git"
   },
   "bugs": {
-    "url": "https://github.com/wnbx-net/kawajs/issues"
+    "url": "https://github.com/wnbxlabs/kawajs/issues"
   },
   "files": [
     "dist/cjs/**",
